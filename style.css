@@ -1,0 +1,17 @@
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+p{
+    color: blue;
+}  
+img{
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px;
+}
+
+#rodape{
+    background-color: gray;
+    font-size: x-large;
+    color: white;
+}
